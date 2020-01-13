@@ -5,7 +5,7 @@ There is two versions of exe-files:
 ## Portable version
 You can download it from
 ```
-http://www.mediafire.com/file/voc3vgbegcyjypq/Very_Hot_Keys%2528portable%2529_v1-1.zip/file
+http://www.mediafire.com/file/qcipqaruxg9czt4/Very_Hot_Keys%2528portable%2529_v1.0.1.zip/file
 ```
 It is a zip archive with a folder, unpacked it
 
@@ -18,7 +18,7 @@ Inside a folder look for .exe and run it
 ## Installation version
 You can download it from
 ```
-http://www.mediafire.com/file/8mzg2ky1audn9h2/very-hot-keys-setup-1-1.exe/file
+http://www.mediafire.com/file/0mix8hpy1031bd4/very-hot-keys-setup-1-0-1.exe/file
 ```
 
 To install the app run it.
@@ -58,12 +58,24 @@ block_cipher = None
 
 a = Analysis(['main.py'],
              pathex=['YOUR PATH'],
-             binaries=[('hotkeys.json', '.'), ('settings.json', '.')],
+             binaries=[('hotkeys.json', '.'),
+		       ('settings.json', '.'),
+		       ('keys.json','.'),
+		       ('modes.json', '.')
+			],
              datas=[('interface.py', '.'),
                     ('add_window.py', '.'),
-                    ('edit_window.py', '.'),
                     ('settings.py', '.'),
-                    ('*.txt','.'),
+		    ('add_and_edit_logic.py', '.'),
+                    ('constants.py', '.'),
+                    ('global_definitions.py', '.'),
+                    ('modes_create_logic.py', '.'),
+                    ('profile.py', '.'),
+                    ('profile_logic.py', '.'),
+                    ('settings_logic.py', '.'),
+                    ('LICENSE','.'),
+		    ('NOTICE', '.'),
+		    ('README.md', '.'),
                     ('css','css'),
                     ('images','images')],
              hiddenimports=[],
