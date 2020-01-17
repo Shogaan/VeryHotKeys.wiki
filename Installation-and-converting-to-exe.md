@@ -1,11 +1,11 @@
 # Installation using exe-files
-There is two versions of exe-files:
+There is two versions of exe-files([click](https://github.com/Shogaan/VeryHotKeys/releases)):
 * Portable version
 * Installation version
 ## Portable version
 You can download it from
 ```
-http://www.mediafire.com/file/qcipqaruxg9czt4/Very_Hot_Keys%2528portable%2529_v1.0.1.zip/file
+http://www.mediafire.com/file/rlmzxxhvuc8pwv3/Very_Hot_Keys%2528portable%2529_v1.1.0_x64.zip/file
 ```
 It is a zip archive with a folder, unpacked it
 
@@ -18,7 +18,7 @@ Inside a folder look for .exe and run it
 ## Installation version
 You can download it from
 ```
-http://www.mediafire.com/file/0mix8hpy1031bd4/very-hot-keys-setup-1-0-1.exe/file
+http://www.mediafire.com/file/lgbc7wdexk07xn8/very-hot-keys-setup-1-1-0_%2528x64%2529.exe/file
 ```
 
 To install the app run it.
